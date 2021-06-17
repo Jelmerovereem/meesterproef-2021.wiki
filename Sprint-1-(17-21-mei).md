@@ -57,6 +57,7 @@ We zijn begonnen aan het ontwerpen van de schermen en het maken van de app. Bram
 <img src="https://user-images.githubusercontent.com/58043913/122459059-c3bbf180-cfb0-11eb-9095-3283cbb2debb.jpg" width="200">
 <img src="https://user-images.githubusercontent.com/58043913/122459060-c3bbf180-cfb0-11eb-813d-01f5abaf9091.jpg" width="200">
 
+### Coderen
 We hebben ervoor gekozen om de app met Vue.js te maken. Om structuur te houden in onze werkwijze hebben we ervoor gekozen om issues te gebruiken en github Projects.
 Ik heb nog nooit gewerkt met Vue.js dus het is voor mij een goede uitdaging en leerspeurt. Ik heb 2 hele goede coaches die mij de fijne kneepjes kunnen leren van dit framework.
 Eerst heeft Stan mij de basics van Vue uitgelegd en hoe je componenten opzet in Vue.
