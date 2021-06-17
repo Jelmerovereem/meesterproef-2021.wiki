@@ -58,9 +58,11 @@ We zijn begonnen aan het ontwerpen van de schermen en het maken van de app. Bram
 <img src="https://user-images.githubusercontent.com/58043913/122459060-c3bbf180-cfb0-11eb-813d-01f5abaf9091.jpg" width="200">
 
 ### Coderen
-We hebben ervoor gekozen om de app met Vue.js te maken. Om structuur te houden in onze werkwijze hebben we ervoor gekozen om issues te gebruiken en github Projects.
-Ik heb nog nooit gewerkt met Vue.js dus het is voor mij een goede uitdaging en leerspeurt. Ik heb 2 hele goede coaches die mij de fijne kneepjes kunnen leren van dit framework.
+We hebben ervoor gekozen om de app met Vue.js te maken. Om structuur te houden in onze werkwijze hebben we ervoor gekozen om issues te gebruiken en github Projects.  
+Ik heb nog nooit gewerkt met Vue.js dus het is voor mij een goede uitdaging en leerspeurt. Ik heb 2 hele goede coaches die mij de fijne kneepjes kunnen leren van dit framework.  
 Eerst heeft Stan mij de basics van Vue uitgelegd en hoe je componenten opzet in Vue.
-Ik ben begonnen met het maken van de homepage.
-Daarna ben ik begonnen aan de force slider & aan de push button, deze zijn [hier](https://gyro-project-v1.herokuapp.com/#/) te vinden.
+
+Ik ben begonnen met het maken van de homepage.  
+Daarna ben ik begonnen aan de force slider, [sidebar met live model(Oussama heeft met model gemaakt)](https://github.com/ofahchouch-gh/gyro-project/blob/v1/www/src/components/organisms/LiveSidebar.vue) & aan de push button, deze zijn [hier](https://gyro-project-v1.herokuapp.com/#/) te vinden.
+
 Tot nu toe was het even wennen om dit in Vue te maken, maar het heeft wel wat en het ging best makkelijk.
