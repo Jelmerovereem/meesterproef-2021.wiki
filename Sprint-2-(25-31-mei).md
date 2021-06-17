@@ -19,4 +19,4 @@ We hebben hier en daar wat gediscussiëerd en de beste elementen gecombineerd:
 
 ### Mijn aandeel
 Ik heb de switch tussen [drawing en direct mode](https://github.com/ofahchouch-gh/gyro-project/blob/75fe202e28be8ddc72e4665d00321b8bcef82eb8/www/src/views/v2/Controls.vue#L9-L11) gemaakt & de [recent/saved regions sidebar](https://github.com/ofahchouch-gh/gyro-project/blob/v2/www/src/components/organisms/SavedZones.vue).
-Ik ben blij met het resultaat en heb zeker wat nieuws geleerd tijdens het maken van deze elementen.
+Ik ben blij met het resultaat en heb zeker wat nieuws geleerd tijdens het maken van deze elementen. En kan met goed vertrouwen de volgende meeting in met de therapeuten.
