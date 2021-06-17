@@ -1,0 +1,15 @@
+### Meeting met therapeuten
+We begonnen de sprint weer met een meeting met de therapeuten.  
+Dit was de feedback die we uit de meeting hebben gekregen:  
+* De automation bar was moeilijk te vinden & de interval moet ook random kunnen
+* De cijfers van de twist functie waren onduidelijk, we kwamen met het idee om pijlen te gebruiken
+* De poppetjes bij de dartbord zijn onduidelijk, welke kant wijzen ze nou op?
+* Het tekenen van gebieden en verplaatsen van punten voelt nog niet natuurlijk genoeg
+* Kracht aanwijzingen toevoegen aan het dartbord
+* Styling moet aangepast worden naar meer de kleuren en uitstraling van Erasmus MC & TU Delft
+* Er moet een resultaten pagina komen
+
+Ik heb niet echt feedback gekregen om mijn gemaakte elementen, maar dat is niet erg, want we werken als een team aan de app waardoor we overal onze skills kunnen toepassen.
+
+We hebben hierna de taken verdeelt, ik kreeg de taak om aan de resultaten pagina te werken.
+We hebben eerst in Figma een ontwerpje opgeklopt:
