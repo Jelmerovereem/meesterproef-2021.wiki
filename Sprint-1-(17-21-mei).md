@@ -52,7 +52,7 @@ We zijn begonnen aan het ontwerpen van de schermen en het maken van de app. Bram
 
 <img src="https://user-images.githubusercontent.com/58043913/122459056-c28ac480-cfb0-11eb-9cc7-f01588c977d6.jpg" width="400">
 <img src="https://user-images.githubusercontent.com/58043913/122459057-c3235b00-cfb0-11eb-8663-ca708226ee65.jpg" width="400">
-<img src="https://user-images.githubusercontent.com/58043913/122459058-c3235b00-cfb0-11eb-86da-c806e54e355b.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/58043913/122459058-c3235b00-cfb0-11eb-86da-c806e54e355b.jpg" width="400">  
 
 <img src="https://user-images.githubusercontent.com/58043913/122459059-c3bbf180-cfb0-11eb-9095-3283cbb2debb.jpg" width="200">
 <img src="https://user-images.githubusercontent.com/58043913/122459060-c3bbf180-cfb0-11eb-813d-01f5abaf9091.jpg" width="200">
