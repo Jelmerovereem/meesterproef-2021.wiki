@@ -1,0 +1,188 @@
+### Meeting met therapeuten
+We hebben eerst weer getest met de therapeuten. Dit is de echte laatste test van dit project. Volgende meeting gaan we het final prototype presenteren.
+
+De feedback die we hebben gekregen deze keer:
+* Patiënten moeten een anonieme optie krijgen
+* Het hoofd in het midden van het darbord is te mannelijk, iets meer unisex maken
+* Het was nog onduidelijk en niet natuurlijk hoe individuele punten verwijderd konden worden op het dartbord
+* Timeline is goed, maar het zou goed zijn als de krachten gemapped zijn op de timeline
+* Timeline is nog beetje bugged, sommige punten springen boven de assen
+
+Voor mij was het duidelijk wat ik kon gaan doen, verder werken aan de timeline.  
+Ik kan de krachten mappen op de timeline en omzetten naar een d3.js scatterplot.
+
+Ik begon aan het omzetten naar een d3.js scatterplot, ik heb al vaker gewerkt met d3 & een scatterplot maken, alleen niet in Vue.js.  
+Ik heb hier veel tijd aan besteed, omdat het in Vue op veel verschillende manieren kan.  
+Na veel getob en verschillende dingen geprobeerd kwam ik met dit:
+<details>
+<summary>Code block</summary>
+<a href="https://github.com/ofahchouch-gh/gyro-project/blob/b1ea1a2e0a56776ef68cd84d05ab47d42dcb2102/www/src/components/molecules/ResultsTimeline.vue" target="_blank">Browse naar file</a>
+
+```Vue
+<template>
+	<div>
+		<div>
+			<svg :width="width" :height="height" class="perturbations-timeline" ref="svg"></svg>
+		</div>
+	</div>
+</template>
+
+<script>
+	import * as d3 from 'd3'
+
+	export default {
+		props: ['perturbations', 'lastTraining'],
+		data() {
+			return {
+				width: 900,
+				height: 400,
+				path: ''
+			}
+		},
+		mounted() {
+			this.render(this.perturbations)
+		},
+		methods: {
+			render(data) {
+				const svg = d3.select("svg.perturbations-timeline")
+				this.xValue = obj => {
+					let timestamp = obj.timestamp - this.lastTraining.startTime
+					let endedTime = this.lastTraining.endTime - this.lastTraining.startTime
+					let gemiddelde = (timestamp / endedTime) * 100
+					gemiddelde = gemiddelde.toFixed(0)
+					return gemiddelde
+				}
+				this.yValue = obj => {
+					const coordinates = obj.coordinates.map(c => (Math.abs(c) * 100))
+					const maxNum = Math.max(...coordinates)
+					return maxNum
+				}
+
+				const margin = {
+					top: 50,
+					right: 40,
+					bottom: 50,
+					left: 150
+				}
+				
+				const innerWidth = this.width - margin.left - margin.right;
+				const innerHeight = this.height - margin.top - margin.bottom;
+
+				this.xScale = d3.scaleLinear()
+					.domain([0, 100])
+					.range([0, innerWidth])
+					.nice()
+
+				this.yScale = d3.scaleLinear()
+					.domain([100, 0])
+					.range([0, innerHeight])
+
+
+				const xAxis = d3.axisBottom(this.xScale)
+					.tickFormat(d => {
+						const deltaTime = this.lastTraining.endTime - this.lastTraining.startTime
+						let timeOnScale = (deltaTime / 100) * d
+						let minutes = Math.floor(timeOnScale/60000)
+						let seconds = ((timeOnScale % 60000) / 1000).toFixed(0)
+						minutes = minutes < 10 ? `0${minutes}` : minutes
+		  				seconds = seconds < 10 ? `0${seconds}` : seconds
+						return `${minutes}:${seconds}`
+					})
+					.tickSize(-innerHeight)
+
+				const yAxis = d3.axisLeft(this.yScale)
+					.tickFormat(d => `${d}%`)
+					.tickSize(-innerWidth)
+
+				const group = svg.append("g")
+					.attr("class", "circleGroup")
+					.attr("transform", `translate(${margin.left}, ${margin.top})`)
+
+				const yAxisGroup = group.append("g").call(yAxis)
+					d3.selectAll(".domain")
+					.remove()
+
+				const xAxisGroup = group.append("g").call(xAxis)
+					.attr("transform", `translate(0, ${innerHeight + 30})`)
+
+				xAxisGroup
+					d3.select(".domain")
+					.remove()
+
+				xAxisGroup.selectAll("line")
+					.attr("stroke", "white")
+					.remove()
+				xAxisGroup.selectAll("text")
+					.attr("font-size", 14)
+					.attr("fill", "white")
+
+				yAxisGroup.selectAll("line")
+					.attr("stroke", value => {
+						if ((value < 25) || (value >= 50 && value < 75)) {
+							return "#cfcecc"
+						} else if ((value > 25 && value < 50) || (value > 75)) {
+							return "white"
+						}
+						return "red"
+					})
+					.attr("stroke-width", 40)
+
+				yAxisGroup.selectAll("text")
+					.attr("font-size", 14)
+					.attr("x", -10)
+					.attr("fill", "white")
+
+				xAxisGroup.append("text")
+					.attr("fill", "white")
+					.attr("y", 60)
+					.attr("x", innerWidth / 2)
+					.text("Duration")
+
+				this.updateTimelineData(data)
+
+				group.append("text")
+					.attr("y", -30)
+					.attr("fill", "white")
+					.text("Perturbations")
+			},
+			updateTimelineData(data) {
+				const group = d3.select(".circleGroup")
+				
+				const svg = d3.select("svg.perturbations-timeline")
+
+				const t = svg.transition()
+					.duration(750)
+
+				group.selectAll("circle")
+					.data(data)
+					.join(
+						enter => enter.append("circle")
+							.attr("cy", obj => this.yScale(this.yValue(obj)))
+							.attr("cx", obj => this.xScale(this.xValue(obj)))
+							.attr("fill", obj => obj.success ? "#35C755" : "red")
+							.call(enter => enter.transition(t)
+								.attr("r", 15)),
+
+						update => update
+							.call(update => update.transition(t)
+								.attr("r", 10)),
+
+						exit => exit
+							.attr("fill", "grey")
+							.call(exit => exit.transition(t)
+								.attr("opacity", 0)
+								.remove())
+						)
+			}
+		},
+		watch: {
+			perturbations(val) {
+				console.log(val);
+				this.updateTimelineData(val)
+			}
+		}
+	}
+</script>
+```
+
+</details>
