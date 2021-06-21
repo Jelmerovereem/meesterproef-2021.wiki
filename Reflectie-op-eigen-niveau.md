@@ -19,7 +19,14 @@ We hebben alsnog een redelijk goede score kunnen krijgen bij lighthouse, helaas 
 
 
 ## Browser Technologies
+Bij dit vak gaat het over je website/app toegankelijk te maken voor zoveel mogelijk mensen. Omdat we Vue.js gebruiken is de app bij het uitzetten van JavaScript meteen kansloos. Dus qua web technologieën is er niet veel aandacht aan besteed.
+Wel hebben we het process en de iteraties volgens deze volgorde gedaan: funcitonal -> reliable -> usable -> pleasurable.  
+**Functional**, omdat het eerst we ons eerst hebben gefocust op dat de controls en settings werkten.  
+**Reliable**, omdat er een veilig registreer en login systeem in zit en de rest van de app voldoet aan de eisen van de therapeuten/eindgebruikers.   
+**Usable**, omdat er nagedacht is over de userflow en over primary en secondary actions.   
+**Pleasurable**, omdat er animaties, icoontjes, states in zijn verwerkt.
 
 ## Real-time Web
+
 
 ## Human Centred Design
