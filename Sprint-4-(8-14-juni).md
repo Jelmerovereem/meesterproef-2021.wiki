@@ -186,3 +186,5 @@ Na veel getob en verschillende dingen geprobeerd kwam ik met dit:
 ```
 
 </details>
+
+Dit werkte in principe prima. Alleen de update pattern ging nog niet heel lekker en de krachten heb ik gemapt door middel van de ticks een dikke stroke te geven, dit is nog niet echt een goede manier en de krachten kloppen ook niet 100%. Dus hier moet nog aan gewerkt worden, waarschijnlijk met hulp van Stan.
