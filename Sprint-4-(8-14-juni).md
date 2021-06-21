@@ -11,6 +11,16 @@ De feedback die we hebben gekregen deze keer:
 Voor mij was het duidelijk wat ik kon gaan doen, verder werken aan de timeline.  
 Ik kan de krachten mappen op de timeline en omzetten naar een d3.js scatterplot.
 
+
+We hebben eerst nog besloten om de styling aan te passen van de app, we hadden namelijk van Joost gehoord dat we wat dingen moesten aanpassen voordat we het gaan presenteren. Toen we deze punten hebben doorgevoerd, zag de app er een beetje gek uit en hebben we ervoor gekozen om de kleuren wat te veranderen. Voor de resultaten pagina hebben we even snel iets gemaakt wat het kan worden:
+
+<img src="https://user-images.githubusercontent.com/58043913/122750875-5c8f8d00-d28f-11eb-9502-5f484b2619b3.jpg" width="400">
+
+Toen heb ik de kleuren ook in de app aangepast en wat tweaks gedaan, de grootste verschillen waren in de achtergrond en in de comparison graphs.  
+**Comparison graph**  
+<img src="https://user-images.githubusercontent.com/58043913/122751190-b85a1600-d28f-11eb-8b0b-57470e4593f0.png" width="500">
+
+
 Ik begon aan het omzetten naar een d3.js scatterplot, ik heb al vaker gewerkt met d3 & een scatterplot maken, alleen niet in Vue.js.  
 Ik heb hier veel tijd aan besteed, omdat het in Vue op veel verschillende manieren kan.  
 Na veel getob en verschillende dingen geprobeerd kwam ik met dit:
