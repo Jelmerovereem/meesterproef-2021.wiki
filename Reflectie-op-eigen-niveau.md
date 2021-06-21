@@ -27,6 +27,11 @@ Wel hebben we het process en de iteraties volgens deze volgorde gedaan: funciton
 **Pleasurable**, omdat er animaties, icoontjes, states in zijn verwerkt.
 
 ## Real-time Web
+Dit vak ging om het real time van input en data te verwerken. We hebben dit toegepast tijdens het maken van de 3d model. Deze reageert realtime op de controls via sockets.
 
+<img src="https://user-images.githubusercontent.com/58043913/122770762-0f6ae580-d2a6-11eb-9901-cd2e35d8e8cd.gif" width="700">
 
 ## Human Centred Design
+Dit vak ging om het testen en iteren met je eindgebruiker om zo een web applicatie op maat te leveren.
+Dit hebben wij het meest kunnen toepassen tijdens het project.  
+We hebben elke week met onze eindgebruiker getest en daarna iteraties gemaakt. Op het einde hebben we een applicatie die heel specifiek voor deze use case is, helemaal op maat gemaakt. Heel erg geslaagd! ✅ 
