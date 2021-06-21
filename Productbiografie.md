@@ -6,3 +6,4 @@ Dit is mijn productbiografie voor de meesterproef 2021. Hier heb ik per week bij
 * [Sprint 3 1-7 juni](https://github.com/Jelmerovereem/meesterproef-2021/wiki/Sprint-3-(1-7-juni))
 * [Sprint 4 8-14 juni](https://github.com/Jelmerovereem/meesterproef-2021/wiki/Sprint-4-(8-14-juni))
 * [Sprint 5 14-18 juni](https://github.com/Jelmerovereem/meesterproef-2021/wiki/Sprint-5-(14-18-juni))
+* [Reflectie op eigen niveau](https://github.com/Jelmerovereem/meesterproef-2021/wiki/Reflectie-op-eigen-niveau)
