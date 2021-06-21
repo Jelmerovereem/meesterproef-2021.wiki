@@ -36,7 +36,7 @@ Ik ben eerst begonnen aan de patienten op het dashboard, daar moet een uitklapba
             </div>
 ```
 
-We hebben eerst nog besloten om de styling aan te passen van de app, we hadden namelijk van Joost gehoord dat we wat dingen moesten aanpassen voordat we het gaan presenteren. Toen we deze punten hebben doorgevoerd, zag de app er een beetje gek uit en hebben we ervoor gekozen om de kleuren wat te veranderen. Voor de resultaten pagina hebben we even snel iets gemaakt wat het kan worden:
+We hebben eerst nog besloten om de styling aan te passen van de resultaten pagina. Voor de resultaten pagina hebben we even snel iets gemaakt wat het kan worden:
 
 <img src="https://user-images.githubusercontent.com/58043913/122750875-5c8f8d00-d28f-11eb-9502-5f484b2619b3.jpg" width="400">
 
