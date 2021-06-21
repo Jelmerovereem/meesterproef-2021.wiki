@@ -12,4 +12,11 @@ Dit was de feedback die we uit de meeting hebben gekregen:
 Ik heb niet echt feedback gekregen om mijn gemaakte elementen, maar dat is niet erg, want we werken als een team aan de app waardoor we overal onze skills kunnen toepassen.
 
 We hebben hierna de taken verdeelt, ik kreeg de taak om aan de resultaten pagina te werken.
-We hebben eerst in Figma een ontwerpje opgeklopt:
+Ik heb eerst in Figma een paar ontwerpen opgeklopt:
+<img src="https://user-images.githubusercontent.com/58043913/122746995-d83b0b00-d28a-11eb-9b61-8a4ee709297c.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/58043913/122746999-da04ce80-d28a-11eb-896a-dbe49ed84b69.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/58043913/122747004-db35fb80-d28a-11eb-96c5-1bf448ed98a3.jpg" width="400">
+
+Hier kwamen de ideeën voor het dartbord met een timeline te gebruiken.  
+Na wat sparren en iteraties met elkaar kwamen we met dit:  
+<img src="https://user-images.githubusercontent.com/58043913/122747296-2fd97680-d28b-11eb-8895-d4cb7b95138e.jpg" width="300">
