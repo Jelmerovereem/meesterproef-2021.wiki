@@ -11,6 +11,30 @@ De feedback die we hebben gekregen deze keer:
 Voor mij was het duidelijk wat ik kon gaan doen, verder werken aan de timeline.  
 Ik kan de krachten mappen op de timeline en omzetten naar een d3.js scatterplot.
 
+Ik ben eerst begonnen aan de patienten op het dashboard, daar moet een uitklapbare panel komen om trainingen te zien. Dit kwam uit een design gesprek die ik met Vasilis heb gehad.
+
+<img src="https://user-images.githubusercontent.com/58043913/122753330-6797ec80-d292-11eb-8677-2b8c429f4f32.gif" width="500">
+
+```Vue
+            <div class="patient-panel" :class="{ open: openPanel && openPanel === patient._id }">
+              <div class="buttons">
+                <button @click="$router.push(`/patient-details/${patient._id}`)" class="button">
+                  <font-awesome-icon class="icon" icon="pencil-alt"/>
+                  <p>Edit</p>
+                </button>
+                <button @click="deletePatient(patient._id)" class="button error">
+                  <font-awesome-icon class="icon" icon="trash"/>
+                  <p>Delete</p>
+                </button>
+              </div>
+              <section v-if="patient.trainings && patient.trainings.length > 0" class="sessions">
+                <div v-for="training in dateTimeSort(patient.trainings)" :key="training._id" class="training-session" @click="$router.push(`/results/${training._id}`)">
+                  <p>{{ convertDay(training.endTime) }} at {{ convertTime(training.endTime) }}</p>
+                  <font-awesome-icon v-if="patient.trainings && patient.trainings.length > 0" class="icon" icon="caret-right"/>
+                </div>
+              </section>
+            </div>
+```
 
 We hebben eerst nog besloten om de styling aan te passen van de app, we hadden namelijk van Joost gehoord dat we wat dingen moesten aanpassen voordat we het gaan presenteren. Toen we deze punten hebben doorgevoerd, zag de app er een beetje gek uit en hebben we ervoor gekozen om de kleuren wat te veranderen. Voor de resultaten pagina hebben we even snel iets gemaakt wat het kan worden:
 
